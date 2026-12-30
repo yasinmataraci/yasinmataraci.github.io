@@ -1,0 +1,33 @@
+Fortavor – Tower Defense
+Press kit for iPhone
+
+Fortavor is a single-player tower defense game built around split-second decisions. On a frozen lake, players can block one bridge for six seconds. While the barricade holds, they can move their commander to the other crossing or call in reinforcements.
+
+The campaign spans 100 stages with a boss every ten. A Longbowman slows fast runners, while a Crossbowman breaks shields. Changing that choice means selling the tower and rebuilding it. After stage five, players can try to beat their own record in Last Stand.
+
+At a glance
+• Developer and publisher — Kadir Yasin Mataracı
+• Platform — iPhone
+• Release — Upcoming. No release date announced.
+• Price — Free with optional rewarded ads
+• Languages — 50, including English and Turkish
+• Modes — Campaign and Last Stand, both playable offline without an account
+• Features — Eight commanders, three campaign difficulties and eight Last Stand maps
+
+Gameplay video and press downloads
+https://yasinmataraci.github.io/fortavor/
+
+Press contact
+yasinmataraci@gmail.com
+
+Image credit
+Fortavor / Kadir Yasin Mataracı
+
+The ZIP contains the game logo, a 1024 × 1024 app icon and six original screenshots in English (2622 × 1206 PNG).
+
+Fortavor-en-01.png    06 · Both bridges share a 28-second cooldown.
+Fortavor-en-02.png    09 · A battering ram approaches from the lower right.
+Fortavor-en-03.png    13 · Cavalry head for the lower bridge as infantry approach the upper crossing.
+Fortavor-en-04.png    13 · Longbowman or Crossbowman? A preview of the next wave informs the choice.
+Fortavor-en-05.png    Last Stand · The third army advances across the lava fields.
+Fortavor-en-06.png    The capital · Tower research and caravan progress between battles.

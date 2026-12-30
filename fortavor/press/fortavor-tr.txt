@@ -1,0 +1,33 @@
+Fortavor – Kule Savunma
+iPhone için basın dosyası
+
+Fortavor, iPhone için geliştirilen tek kişilik bir kule savunma oyunu. Donmuş göldeki iki köprüye aynı anda saldırı geldiğinde oyuncu yalnızca birini altı saniyeliğine kapatabiliyor. Diğer geçidi savunmak için komutanını oraya göndermek mi daha iyi, yoksa takviye çağırmak mı?
+
+100 bölümlük seferde her on bölümde bir hükümdar kaleye yürüyor. Uzun Yaycı koşucuları yavaşlatıyor, Arbaletçi kalkanları kırıyor. Bu seçimi değiştirmek için kuleyi satıp yeniden kurmak gerekiyor. Beşinci bölümü kazanan oyuncular Son Direniş’te kendi rekorlarını kırmayı deneyebiliyor.
+
+Künye
+• Geliştirici ve yayıncı — Kadir Yasin Mataracı
+• Platform — iPhone
+• Çıkış — Henüz yayımlanmadı. Çıkış tarihi açıklanmadı.
+• Fiyat — Ücretsiz. Ödüllü reklamları izlemek isteğe bağlı.
+• Diller — Türkçe ve İngilizce dahil 50 dil
+• Modlar — Sefer ve Son Direniş çevrimdışı oynanabiliyor. Hesap gerekmiyor.
+• İçerik — Sekiz komutan, seferde üç zorluk seviyesi ve sekiz Son Direniş haritası
+
+Oynanış videosu ve basın dosyaları
+https://yasinmataraci.github.io/fortavor/tr/
+
+Basın iletişimi
+yasinmataraci@gmail.com
+
+Görsel kaynağı
+Fortavor / Kadir Yasin Mataracı
+
+ZIP dosyasında oyun logosu, 1024 × 1024 uygulama simgesi ve Türkçe arayüzden altı özgün ekran görüntüsü (2622 × 1206 PNG) bulunuyor.
+
+Fortavor-tr-01.png    06 · Barikat kurulunca iki köprü için de 28 saniyelik bekleme süresi başlıyor.
+Fortavor-tr-02.png    09 · Sağ alttan bir koçbaşı yaklaşıyor.
+Fortavor-tr-03.png    13 · Piyadeler üst geçide yaklaşırken süvariler alt köprüye yöneliyor.
+Fortavor-tr-04.png    13 · Uzun Yaycı mı, Arbaletçi mi? Sıradaki dalganın içeriği seçim ekranında görünüyor.
+Fortavor-tr-05.png    Son Direniş · Üçüncü ordu lavların arasından ilerliyor.
+Fortavor-tr-06.png    Kraliyet Başkenti · Savaşlar arasında kule araştırmaları ve kervanların durumu.
